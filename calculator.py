@@ -20,7 +20,7 @@ def calculator(sign, first_number, second_number):
     return result
 
 
-# set the define function main for inputs
+# Define function main for inputs
 def main():
     # Display a welcoming statement
     print("Welcome to the number calculator .")
@@ -40,17 +40,19 @@ def main():
         first_number_str = input("Enter the first number : ")
         # Cast the first number to an integer
         try:
-            first_number_int = int(first_number_str)
+            first_number_float = float(first_number_str)
             # Get the second number as sting
             second_number_str = input("Enter the second number : ")
             # Cast the second number to an integer
             try:
-                second_number_int = int(second_number_str)
+                second_number_float = float(second_number_str)
                 # Calculate the corresponding output
-                result = calculator(sign_as_string, first_number_int, second_number_int)
+                result = calculator(
+                    sign_as_string, first_number_float, second_number_float
+                )
                 # Display the output to user
                 print(
-                    f"The result of {first_number_int} {sign_as_string} {second_number_int} is {result}"
+                    f"The result of {first_number_float} {sign_as_string} {second_number_float} is {result}"
                 )
             except ValueError:
                 print(f"{second_number_str} is not a valid number")
